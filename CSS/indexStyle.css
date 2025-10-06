@@ -1,0 +1,153 @@
+*{
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header{
+    background-color: #005188;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+}
+
+header img{
+    max-width: 100px;
+    max-height: 100px;
+    padding: 5px 30px;
+}
+
+main{
+    background-color: white;
+    color: black;
+    width: 100%;
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    border: none;
+    justify-content: space-between;
+    background-color: white;
+}
+
+h1{
+    text-align: center;
+}
+
+section{
+    margin: 20px;
+    padding: 50px;
+}
+
+#inicio{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#video{
+    justify-content: center;
+    padding: 30px;
+    gap: 20px;
+}
+
+#text{
+    text-align: justify;
+    justify-content: center;
+    padding: 30px;
+    gap: 20px;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+iframe{
+    justify-content: right;
+}
+
+#contenidos{
+    padding: 20px;
+    margin: 0 20px;
+    gap: 20px;
+    text-align: center;
+    width: 50%;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#oferEduc{
+    background-image: url('../Recursos/OfertaEducativa.jpg');
+}
+
+#ubicaciones{
+    background-image: url('../Recursos/Ubicacion.jpg');
+}
+
+#registro{
+    background-image: url('../Recursos/Registro.jpg');
+}
+
+#oferEduc, #ubicaciones, #registro{
+    background-position: center;
+    background-size: cover;
+    color: #84B6F3;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 1);
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: 0.5s;
+    padding: 30px;
+    max-width: 1200px;
+    margin-bottom: 25px;
+}
+
+footer{
+    background-color: #005188;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.fab{
+    color: white;
+    font-size: 1.5em;
+    padding: 5px;
+}
+
+.fab:hover{
+    color: #84B6F3;
+}
+
+#oferEduc:hover{
+    transform: translateX(-20px);
+}
+
+#oferEduc a{
+    color: white;
+}
+
+#ubicaciones a{
+    color: white;
+}
+
+#registro a{
+    color: white;
+}
+
+#ubicaciones:hover{
+    transform: translateX(-20px)
+}
+
+#registro:hover{
+    transform: translateX(-20px);
+}
